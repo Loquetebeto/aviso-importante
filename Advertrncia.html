@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Aviso del Sistema</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #111;
+            color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .alerta {
+            background-color: #1c1c1c;
+            border: 2px solid #ff9800;
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(255, 152, 0, 0.4);
+        }
+
+        .alerta h1 {
+            color: #ff9800;
+            margin-bottom: 20px;
+        }
+
+        .alerta p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .icono {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="alerta">
+        <div class="icono">⚠️</div>
+        <h1>Aviso Importante</h1>
+        <p>
+            Tu equipo se apagará en un tiempo estimado.<br><br>
+            Esto ocurre porque el administrador ha activado el modo de
+            <strong>ahorro del sistema</strong>.
+        </p>
+    </div>
+</body>
+</html>
